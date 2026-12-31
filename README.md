@@ -12,7 +12,8 @@ Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte, Verlaufsgraphen und eigene
 
 ![Acht Pixoo64-Theme-Voreinstellungen](docs/Pixoo64_Dashboard_Manager_Theme_Design.png)
 
-- **Datenseiten und GIFs im Wechsel zeigen.** Wähle deine eigenen 64x64px GIF-Motive aus deinen Ordnern. Die Auswahl der anzuzeigenden Ordner geschieht über den Dateimanager im "Motive" Tab. Stelle Dauer und Übergänge für Datenseiten und GIFs global oder für Datenseiten und GIFs getrennt ein - von AUS bis ALLE ist alles möglich. Für viele Übergangseffekte sind 2 Richtungsvarianten auswählbar (entweder/oder). Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfügt über eine Automatik, die mindestens einen vollständigen Animations-Durchlauf anzeigt. 
+- **Datenseiten und GIFs im Wechsel zeigen.** Wähle deine eigenen 64x64px GIF-Motive aus deinen Ordnern. Die Auswahl der anzuzeigenden Ordner geschieht über den Dateimanager im "Motive" Tab. Stelle Dauer und Übergänge für Datenseiten und GIFs global oder für Datenseiten und GIFs getrennt ein - von AUS bis ALLE ist alles möglich. Für viele Übergangseffekte sind 2 Richtungsvarianten auswählbar (entweder/oder) und jeder Übergangseffekt verfügt zudem über eine animierte Demo-Vorschau.
+Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfügt zusätzlich noch über eine Automatik, die mindestens einen vollständigen Animations-Durchlauf der GIFs sicherstellt. Die Aktualisierungszeit der Verlaufsgraphen kann hier derzeit auch noch angepasst werden. Dieser Punkt wechselt aber ab der nächsten Version in den Tab Datenseiten.
 
 ![Pixoo64-Gerätesteuerung](docs/Pixoo64_Dashboard_Manager_Wiedergabe_Uebergaenge.png)
 
