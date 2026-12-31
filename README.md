@@ -8,19 +8,19 @@ Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte, Verlaufsgraphen und eigene
 
 ## Was der Manager kann
 
-- **Datenseiten gestalten.** Kombiniere aktuelle Werte und Recorder-Verläufe in bis zu drei Zeilen pro Seite. Wähle ein Standardtheme oder erstelle eine eigene Farbpalette. Die Vorschau zeigt die Seite vor dem Einsatz auf dem Display.
+- **Datenseiten gestalten.** Kombiniere aktuelle Werte und Recorder-Verläufe in bis zu drei Zeilen pro Seite. Wähle ein Standardtheme oder erstelle eine eigene Farbpalette. Die Vorschau zeigt die Seite vor dem Einsatz auf dem Display. Datenseiten können neben dem global eigestellten auch jeweils ein eigenes, individuelles Theme bekommen.
 
 ![Acht Pixoo64-Theme-Voreinstellungen](docs/Pixoo64_Dashboard_Manager_Theme_Design.png)
 
-- **Datenseiten und GIFs im Wechsel zeigen.** Wähle Motive aus deinen eigenen Ordnern. Stelle Dauer und Übergänge für Datenseiten und GIFs ein. Bei der automatischen GIF-Dauer spielt die Animation einen vollständigen Durchlauf.
+- **Datenseiten und GIFs im Wechsel zeigen.** Wähle deine eigenen 64x64px GIF-Motive aus deinen Ordnern. Die Auswahl der anzuzeigenden Ordner geschieht über den Dateimanager im "Motive" Tab. Stelle Dauer und Übergänge für Datenseiten und GIFs global oder für Datenseiten und GIFs getrennt ein - von AUS bis ALLE ist alles möglich. Für viele Übergangseffekte sind 2 Richtungsvarianten auswählbar (entweder/oder). Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfügt über eine Automatik, die mindestens einen vollständigen Animations-Durchlauf anzeigt. 
 
 ![Pixoo64-Gerätesteuerung](docs/Pixoo64_Dashboard_Manager_Wiedergabe_Uebergaenge.png)
 
-- **Den Pixoo lokal bedienen.** Mit der klassischen LAN-API regelst du die Helligkeit, schaltest das Display ein oder aus und siehst die Erreichbarkeit in Home Assistant.
+- **Den Pixoo lokal bedienen.** Über die klassische LAN-API steuerst du deinen Pixoo64 unabhängig von der originalen Divoom-App. Du kannst die Helligkeit einstellen, das Display ein- oder ausschalten, die Gerätezeit synchronisieren (auch automatisch) und Settings wie 12/24h Anzeige, Temperatur in °C oder °F, sowie die Ausrichtung (0°, 90°, 180°, 270°) und Spiegelung auslesen und verändern. Darüber hinaus siehst du die Erreichbarkeit des Pixoo64 in Home Assistant.
 
 ![Pixoo64-Gerätesteuerung](docs/Pixoo64_Dashboard_Manager_Geraetesteuerung.png)
 
-- **Schlaf- und Nachtzeiten festlegen.** Die Rotation pausiert während der Schlafzeit. Eine manuelle Helligkeitsänderung gilt bis zum nächsten wirksamen Zeitplanwechsel.
+- **Schlaf- und Nachtzeiten festlegen.** Wie in der Original-App kannst du auch über den Dashboard-Manager eine Schlafzeit und einen Nachtmodus mit eigener Tag/Nacht-Helligkeit aktivieren. Änderst Du die globale Helligkeit, überschreibt dies die geplant eingestellte Helligkeit bis wieder ein Wechsel über den Zeitplan ansteht. Die Seiten-Rotation pausiert während der Schlafzeit.
 
 ![Pixoo64-Zeitpläne](docs/Pixoo64_Dashboard_Manager_Zeitplaene.png)
 
