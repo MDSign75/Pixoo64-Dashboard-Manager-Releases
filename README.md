@@ -1,4 +1,4 @@
-# Pixoo64 Dashboard Manager
+# Pixoo64 Dashboard Manager für Home Assistant
 
 Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte, Verlaufsgraphen und eigene GIFs auf einem **Divoom Pixoo64**. Du gestaltest die Datenseiten und richtest die Wiedergabe für jedes Display in einer Home-Assistant-Karte ein.
 
