@@ -1,6 +1,19 @@
 # Pixoo64 Dashboard Manager
 
-Eine Home-Assistant-Integration für Live-Sensorwerte, Verlaufsgraphen und eigene GIFs auf dem Divoom Pixoo64. Geräte, Datenseiten, Zeitpläne und Rotation richtest du in einer Dashboard-Karte ein.
+Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte, Verlaufsgraphen und eigene GIFs auf einem **Divoom Pixoo64**. Du gestaltest die Datenseiten und richtest die Wiedergabe für jedes Display in einer Home-Assistant-Karte ein.
+
+![Acht Pixoo64-Datenseiten mit Graphen und Messwerten](docs/demo-data-pages.png)
+
+*Beispielseiten aus dem Manager. Die 64×64-Ausgabe ist vergrößert dargestellt und verwendet synthetische Messwerte.*
+
+## Was der Manager kann
+
+- **Datenseiten gestalten.** Kombiniere aktuelle Werte und Recorder-Verläufe in bis zu drei Zeilen pro Seite. Wähle ein Standardtheme oder erstelle eine eigene Farbpalette. Die Vorschau zeigt die Seite vor dem Einsatz auf dem Display.
+- **Datenseiten und GIFs im Wechsel zeigen.** Wähle Motive aus deinen eigenen Ordnern. Stelle Dauer und Übergänge für Datenseiten und GIFs ein. Bei der automatischen GIF-Dauer spielt die Animation einen vollständigen Durchlauf.
+- **Den Pixoo lokal bedienen.** Mit der klassischen LAN-API regelst du die Helligkeit, schaltest das Display ein oder aus und siehst die Erreichbarkeit in Home Assistant.
+- **Schlaf- und Nachtzeiten festlegen.** Die Rotation pausiert während der Schlafzeit. Eine manuelle Helligkeitsänderung gilt bis zum nächsten wirksamen Zeitplanwechsel.
+
+## Beta 8.3 ausprobieren
 
 Die öffentliche Beta 8.3 ist als ZIP für die manuelle Installation verfügbar. Home Assistant lädt die mitgelieferte Karte automatisch.
 
@@ -8,4 +21,4 @@ Die öffentliche Beta 8.3 ist als ZIP für die manuelle Installation verfügbar.
 - [Erstinstallation, Update und Rückkehr](INSTALLATION.de.md)
 - [Release-Hinweise und Prüfsumme](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/tag/0.1.0-beta.8.3)
 
-Der Marketplace-Umstieg und Folgeupdates über den Marketplace werden separat getestet. Den Stand der ZIP-Beta und bekannte Einschränkungen findest du in den Release-Hinweisen.
+Den Stand der ZIP-Beta und bekannte Einschränkungen findest du in den Release-Hinweisen.
