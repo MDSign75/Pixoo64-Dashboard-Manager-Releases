@@ -15,7 +15,12 @@ Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte, Verlaufsgraphen und eigene
 - **Datenseiten und GIFs im Wechsel zeigen.** Wähle Motive aus deinen eigenen Ordnern. Stelle Dauer und Übergänge für Datenseiten und GIFs ein. Bei der automatischen GIF-Dauer spielt die Animation einen vollständigen Durchlauf.
 
 - **Den Pixoo lokal bedienen.** Mit der klassischen LAN-API regelst du die Helligkeit, schaltest das Display ein oder aus und siehst die Erreichbarkeit in Home Assistant.
+
+![Pixoo64-Gerätesteuerung](docs/Pixoo64_Dashboard_Manager_Geraetesteuerung.png)
+
 - **Schlaf- und Nachtzeiten festlegen.** Die Rotation pausiert während der Schlafzeit. Eine manuelle Helligkeitsänderung gilt bis zum nächsten wirksamen Zeitplanwechsel.
+
+![Pixoo64-Zeitpläne](docs/Pixoo64_Dashboard_Manager_Zeitplaene.png)
 
 ## Beta 8.3 ausprobieren
 
