@@ -7,14 +7,6 @@
 - Home Assistant mit aktivem Recorder, Administratorzugang und Zugriff auf das HA-Konfigurationsverzeichnis für die ZIP-Installation. Für den Marketplace ist Home Assistant 2026.11 oder neuer vorgesehen.
 - Ein eingerichteter Divoom Pixoo64 im lokalen Netz. GIF-URL und lokale Gerätesteuerung verwenden die klassische LAN-API auf Port 80. Home Assistant und Pixoo müssen einander im LAN erreichen.
 
-## Umstieg von der bisherigen manuellen Installation
-
-1. Sichere Home Assistant und notiere die URL der bisherigen Dashboard-Ressource für eine mögliche Rückkehr.
-2. Entpacke das Installations-ZIP und kopiere den mitgelieferten Ordner `custom_components/pixoo64_dashboard` in das HA-Konfigurationsverzeichnis neben `configuration.yaml`. Wenn die Version später im Marketplace verfügbar ist, kannst du den Manager dort als **Integration** installieren. Der Marketplace übernimmt dann diesen Kopierschritt.
-3. Entferne einmalig unter **Einstellungen → Dashboards → Ressourcen** den alten Eintrag `/local/pixoo64-dashboard-manager.js` einschließlich `?v=…`. Falls der Menüpunkt fehlt, aktiviere den erweiterten Modus im HA-Benutzerprofil. Bei YAML-verwalteten Ressourcen entfernst du den Eintrag aus der vorhandenen `lovelace.resources`-Liste. Die frühere JavaScript-Datei in `www` kann für eine Rückkehr liegen bleiben.
-4. Starte Home Assistant Core neu und lade das Dashboard im Browser neu. Die Integration lädt die zum Paket gehörende Karte automatisch. Die vorhandene Integration und Karte bleiben eingerichtet. Geräte, Datenseiten, Zeitpläne und Motive werden weiterverwendet.
-5. Öffne die Karte und prüfe, ob die gespeicherten Geräte und Datenseiten erscheinen. Teste eine Vorschau und beobachte den nächsten Wechsel am Pixoo.
-
 ## Manuelle Erstinstallation
 
 1. Sichere Home Assistant und entpacke das Installations-ZIP. Kopiere `custom_components/pixoo64_dashboard` in das HA-Konfigurationsverzeichnis neben `configuration.yaml`.
@@ -47,12 +39,6 @@
 3. Wähle **Anzeige aktivieren** für die gewünschten Geräte und klicke **Speichern**. Erst damit übernimmt Home Assistant die geladene Konfiguration.
 
 Unter **JSON-Text kopieren oder einfügen** findest du die manuelle Texteingabe und die Aktionen **JSON anzeigen** und **JSON übernehmen**.
-
-## Folgeupdates und Rückkehr
-
-- Sobald ein Update im Marketplace angeboten wird, installierst du es unter **Einstellungen → Updates**. Starte Home Assistant Core neu, wenn HA dazu auffordert, und lade das Dashboard neu. Integration und Karte kommen mit demselben Paket. Die Integration verwaltet die Karten-URL. [So funktioniert der Marketplace](https://contributors.home-assistant.io/marketplace/how-it-works/)
-- Für ein manuelles Folgeupdate ab 8.1 kopierst du aus dem ZIP den Ordner `custom_components/pixoo64_dashboard` an dieselbe Stelle im HA-Konfigurationsverzeichnis und ersetzt die vorhandenen Integrationsdateien. Starte HA Core neu und lade das Dashboard neu. Die Integration lädt die aktualisierte Karte automatisch.
-- Für die Rückkehr zu einer älteren manuellen Version stellst du den früheren Integrationsordner und die dazugehörige alte Dashboard-Ressource wieder her. Nutze bei Bedarf deine Sicherung. Starte HA Core neu und lade das Dashboard erneut.
 
 ## Zeitpläne und manuelle Helligkeit
 
