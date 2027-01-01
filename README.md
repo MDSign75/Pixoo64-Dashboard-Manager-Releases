@@ -13,7 +13,7 @@ Der Pixoo64 Dashboard Manager zeigt Live-Sensorwerte und Verlaufsgraphen aus Hom
 ![Acht Pixoo64-Theme-Voreinstellungen](docs/Pixoo64_Dashboard_Manager_Theme_Design.png)
 
 - **Datenseiten und GIFs im Wechsel zeigen.** Wähle deine eigenen 64x64px GIF-Motive aus deinen Ordnern. Die Auswahl der anzuzeigenden Ordner geschieht über den Dateimanager im "Motive" Tab. Stelle Dauer und Übergänge für Datenseiten und GIFs global oder für Datenseiten und GIFs getrennt ein - von AUS bis ALLE ist alles möglich. Für viele Übergangseffekte sind 2 Richtungsvarianten auswählbar (entweder/oder) und jeder Übergangseffekt verfügt zudem über eine animierte Demo-Vorschau.
-Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfügt zusätzlich noch über eine Automatik, die mindestens einen vollständigen Animations-Durchlauf der GIFs sicherstellt. Die Aktualisierungszeit der Verlaufsgraphen kann hier derzeit auch noch angepasst werden. Dieser Punkt wechselt aber ab der nächsten Version in den Tab Datenseiten.
+Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfügt zusätzlich noch über eine Automatik, die mindestens einen vollständigen Animations-Durchlauf der GIFs sicherstellt. Die Aktualisierungszeit der Verlaufsgraphen kannst du pro Seite im Tab Datenseiten einstellen.
 
 ![Pixoo64-Gerätesteuerung](docs/Pixoo64_Dashboard_Manager_Wiedergabe_Uebergaenge.png)
 
@@ -25,12 +25,12 @@ Die Anzeigedauer der Datenseiten ist fest einstellbar, die der GIF-Seiten verfü
 
 ![Pixoo64-Zeitpläne](docs/Pixoo64_Dashboard_Manager_Zeitplaene.png)
 
-## Beta 8.3 ausprobieren
+## Beta 8.4.5 ausprobieren
 
-Die öffentliche Beta 8.3 ist als ZIP für die manuelle Installation verfügbar. Home Assistant lädt die mitgelieferte Karte automatisch.
+Die öffentliche Beta 8.4.5 ist als ZIP für die manuelle Installation verfügbar. Home Assistant lädt die mitgelieferte Karte automatisch.
 
-- [Installations-ZIP für Beta 8.3](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/download/0.1.0-beta.8.3/Pixoo64_Dashboard_Manager_0.1.0-beta.8.3_Install.zip)
-- [Erstinstallation, Update und Rückkehr](INSTALLATION.de.md)
-- [Release-Hinweise und Prüfsumme](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/tag/0.1.0-beta.8.3)
+- [Installations-ZIP für Beta 8.4.5](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/download/0.1.0-beta.8.4.5/Pixoo64_Dashboard_Manager_0.1.0-beta.8.4.5_Install.zip)
+- [Erstinstallation, Update und Rückkehr](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/download/0.1.0-beta.8.4.5/INSTALLATION.de.md)
+- [Release-Hinweise und Prüfsumme](https://github.com/MDSign75/Pixoo64-Dashboard-Manager-Releases/releases/tag/0.1.0-beta.8.4.5)
 
 Den Stand der ZIP-Beta und bekannte Einschränkungen findest du in den Release-Hinweisen.
